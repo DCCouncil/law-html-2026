@@ -1,8 +1,8 @@
 {
   "meta": {
     "build": {
-      "build-date": "2026-11-30",
-      "codified-date": "2026-11-30",
+      "build-date": "2026-12-02",
+      "codified-date": "2026-12-02",
       "platform": {
         "reproducible": "true",
         "version": "2.23.2"
@@ -10,11 +10,11 @@
       "publication": "publication/2026-05-23",
       "repositories": [
         {
-          "commit": "533ed6886ebf32ae7d604a17b3a167cd679ca7a0",
+          "commit": "1ba52862d7970d8075abb6fbb8bab8a6e97226c6",
           "name": "DCCouncil/law-xml"
         },
         {
-          "commit": "864c713529a4d42a9554f96e82eb245934f364df",
+          "commit": "cb2ea59900a14b97605d626666291e7b6ca170ae",
           "name": "DCCouncil/law-xml-codified"
         }
       ],
